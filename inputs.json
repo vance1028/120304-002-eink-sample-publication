@@ -1,0 +1,142 @@
+{
+  "labels": [
+    {
+      "id": "ls1",
+      "type": "whole"
+    },
+    {
+      "id": "ls2",
+      "type": "partial"
+    },
+    {
+      "id": "ls3",
+      "type": "partial"
+    }
+  ],
+  "offers": [
+    {
+      "rev": "v1",
+      "sku": "scarf-a",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "price": 80
+    },
+    {
+      "rev": "v2",
+      "sku": "scarf-b",
+      "languages": [
+        "en",
+        "es",
+        "ar"
+      ],
+      "price": 90
+    }
+  ],
+  "displayWire": [
+    {
+      "id": "b1",
+      "kind": "recv",
+      "label": "ls2",
+      "area": "price",
+      "rev": "v2",
+      "slot": "S1"
+    },
+    {
+      "id": "b2",
+      "kind": "optical",
+      "label": "ls2",
+      "slot": "S2",
+      "price": "v2",
+      "item": "v1"
+    },
+    {
+      "id": "b3",
+      "kind": "optical",
+      "label": "ls1",
+      "slot": "S1",
+      "price": "v1",
+      "item": "v1"
+    }
+  ],
+  "shelfProof": [
+    {
+      "id": "sp1",
+      "slot": "S1",
+      "sample": "scarf-a",
+      "at": 1
+    },
+    {
+      "id": "sp2",
+      "slot": "S2",
+      "sample": "scarf-b",
+      "at": 6
+    },
+    {
+      "id": "sp3",
+      "slot": "S2",
+      "kind": "paper",
+      "sample": "scarf-b",
+      "rev": "v2",
+      "until": 20
+    }
+  ],
+  "buyer": [
+    {
+      "id": "b-22",
+      "slot": "S1",
+      "displayRef": [
+        "v1",
+        "v1"
+      ],
+      "language": "es",
+      "kind": "accepted",
+      "at": 3
+    },
+    {
+      "id": "b-26",
+      "slot": "S2",
+      "displayRef": [
+        "v2",
+        "v1"
+      ],
+      "language": "ar",
+      "kind": "scan",
+      "at": 7
+    }
+  ],
+  "moves": [
+    {
+      "id": "mv1",
+      "label": "ls2",
+      "from": "S1",
+      "to": "S2",
+      "scanAt": 5
+    },
+    {
+      "id": "mv2",
+      "label": "ls1",
+      "from": "S2",
+      "to": "S1",
+      "scanAt": 5
+    }
+  ],
+  "seller": [
+    {
+      "id": "pr1",
+      "kind": "retire",
+      "offer": "v1",
+      "slot": "S2"
+    },
+    {
+      "id": "pr2",
+      "kind": "publish-request",
+      "offer": "v2",
+      "slots": [
+        "S2",
+        "S3"
+      ]
+    }
+  ]
+}
